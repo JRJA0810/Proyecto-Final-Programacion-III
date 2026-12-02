@@ -1,3 +1,4 @@
 ST001|José Rafael Jiménez Acosta|225653|jose.jimenez@potros.itson.edu.mx|Hardware|Alta|El equipo de escritorio no enciende después de un apagón|Resuelta
 ST002|luis|279481|mellamo@gmail.com|Otro|Baja|prueba #xD|Resuelta
 ST003|Azul Nuñez|280105|Azul@gmail.com|Software|Alta|Reprobado Dx|Pendiente
+ST004|chepe|214711|chepe@gmail.com|Otro|Baja|trabaja de medio tiempo- chicago|Pendiente
