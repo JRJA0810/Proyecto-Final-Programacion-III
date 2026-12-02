@@ -122,6 +122,41 @@ public class SoporteCRUD {
         }
         return encontrado;
     }
+    
+    
+    /*Este es un extra de la asignacion, es el metodo para borrar registros o solicitudes a traves del folio
+     y asi esto ocurra al presionar el botón
+    */
+    public boolean eliminarSolicitud(String folioBuscado) throws IOException {
+    // Gaurda todas las líneas del archivo en una lista
+    List<String> registros = leerTodas();
+    boolean encontrado = false;
+
+    for (int i = 0; i < registros.size(); i++) {
+        //separa los datos a traves del |
+        String[] datos = registros.get(i).split("\\|");
+
+        if (datos.length == 8 && datos[0].equalsIgnoreCase(folioBuscado)) {
+            registros.remove(i);
+            encontrado = true;
+            break;
+        }
+    }
+
+    if (encontrado) {
+        //reescribe el archivo completamente
+        try (BufferedWriter buffw =
+                 new BufferedWriter(new FileWriter(ARCHIVO, false))) {
+            //y de nuevo guarda cada registro en su lugar
+            for (String linea : registros) {
+                buffw.write(linea);
+                buffw.newLine();
+            }
+        }
+    }
+
+    return encontrado;
+}
 }
     
 
